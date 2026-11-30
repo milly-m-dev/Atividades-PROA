@@ -1,0 +1,333 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* CONFIGURAÇÃO GERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+/* CORPO DA PÁGINA */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+}
+
+
+/* IMAGEM DE FUNDO */
+
+#foto-fundo {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+#foto-fundo img {
+    width: 100%;
+    height: 65%;
+}
+
+
+/* CONTEÚDO PRINCIPAL */
+
+main {
+    width: 930px;
+    margin: auto;
+}
+
+
+/* CABEÇALHO */
+
+#home-principal {
+    height: 130px;
+    background-image: url("./img/guitarras_header\ \(2\).jpg");
+    background-size: cover;
+    position: relative;
+}
+
+
+/* MENU */
+
+#menu {
+    position: absolute;
+    right: 40px;
+    bottom: 15px;
+    background-color: white;
+}
+
+#menu a {
+    display: inline-block;
+    padding: 10px 18px;
+    text-decoration: none;
+    color: #333;
+    font-size: 12px;
+}
+
+
+/* SEÇÃO VERMELHA */
+
+.red {
+    background-color: #c90000;
+    padding: 30px 40px 45px 40px;
+}
+
+
+/* TEXTO SOBRE A LOJA */
+
+#sobre-nós-um {
+    width: 355px;
+    height: 170px;
+    background-color: #b99696;
+    display: inline-block;
+    vertical-align: middle;
+    padding: 25px;
+    margin-right: 35px;
+}
+
+#sobre-nós-um h3 {
+    color: white;
+    margin-bottom: 25px;
+}
+
+#sobre-nós-um p {
+    color: white;
+    font-size: 12px;
+    line-height: 16px;
+}
+
+
+/* IMAGEM DA LOJA */
+
+#imagem-do-local {
+    width: 405px;
+    height: 220px;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+#imagem-do-local img {
+    width: 405px;
+    height: 220px;
+}
+
+
+/* PRODUTOS */
+
+.branca {
+    background-color: white;
+    padding: 30px 20px 70px 20px;
+    text-align: center;
+}
+
+
+/* PRODUTO */
+
+#produto-violao {
+    width: 190px;
+    display: inline-block;
+    vertical-align: top;
+    text-align: center;
+}
+
+
+#produto-violao img {
+    width: 120px;
+    height: 100px;
+}
+
+
+#produto-violao h3 {
+    font-size: 12px;
+    color: #444;
+    line-height: 16px;
+}
+
+
+#produto-violao p {
+    color: #990000;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+
+/* SEÇÃO LARANJA */
+
+.marrom-alaranjado {
+    width: 100%;
+    height: 300px;
+    background-color: #b95000;
+    padding-top: 30px;
+}
+
+
+/* MAPA */
+
+#localização {
+    width: 445px;
+    height: 225px;
+    display: inline-block;
+    vertical-align: top;
+    margin-left: 30px;
+}
+
+#localização iframe {
+    width: 445px;
+    height: 225px;
+}
+
+
+/* TEXTO SOBRE A LOCALIZAÇÃO */
+
+#sobre-nos-dois {
+    width: 350px;
+    height: 175px;
+    background-color: #b99696;
+    display: inline-block;
+    vertical-align: top;
+    margin-left: 20px;
+    padding: 25px;
+}
+
+#sobre-nos-dois h3 {
+    color: white;
+    margin-bottom: 30px;
+}
+
+#sobre-nos-dois p {
+    color: white;
+    font-size: 12px;
+    line-height: 16px;
+}
+
+
+/* ÁREA DO FORMULÁRIO */
+
+.faca-seu-pedido {
+    width: 43%;
+    height: 280px;
+    background-color: #eeeeee;
+    display: inline-block;
+    vertical-align: top;
+    margin-top: 40px;
+    padding: 30px;
+}
+
+
+/* FORMULÁRIO */
+
+form div {
+    margin-bottom: 12px;
+}
+
+
+label {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+/* CAMPOS */
+
+input[type="text"] {
+    width: 370px;
+    height: 30px;
+}
+
+
+input[type="email"] {
+    width: 370px;
+    height: 30px;
+}
+
+
+/* CAIXA DE PEDIDO */
+
+textarea {
+    width: 220px;
+    height: 100px;
+}
+
+
+/* BOTÃO */
+
+input[type="submit"] {
+    width: 360px;
+    height: 35px;
+}
+
+
+/* REDES SOCIAIS */
+
+.redes-sociais {
+    width: 43%;
+    height: 280px;
+    display: inline-block;
+    vertical-align: top;
+    background-color: #eeeeee;
+    margin-top: 40px;
+    padding: 30px;
+    text-align: center;
+}
+
+
+/* TÍTULO DAS REDES */
+
+#visite-as-redes h3 {
+    color: #17245a;
+    font-size: 19px;
+    margin-top: 30px;
+}
+
+
+/* LOGOS */
+
+#logo {
+    margin-top: 15px;
+}
+
+
+#logo img {
+    width: 70px;
+    height: 70px;
+    margin: 5px;
+}
+
+
+/* RODAPÉ */
+
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 0;
+}
+
+
+#endereco-dois h3 {
+    font-size: 12px;
+}
+
+
+#endereco-dois p {
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+
+/* LOGOS DO RODAPÉ */
+
+#logo-dois {
+    margin-top: 10px;
+}
+
+
+#logo-dois img {
+    width: 25px;
+    height: 25px;
+    margin: 0 8px;
+}

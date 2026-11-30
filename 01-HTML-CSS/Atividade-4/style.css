@@ -1,0 +1,112 @@
+*{
+     margin: auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#fundo{
+    margin: auto;
+    padding: 0;
+    width: 90%;
+}
+
+#limão{
+    height: 100px;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    background-color: lawngreen;
+}
+
+#vermelho{
+     height: 250px;
+    width: 100%;
+    padding: 0;
+    margin: 0px;
+    background-color: red;
+     border:   8px solid palevioletred;
+     display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.rosa{
+    position: relative;
+    width: 47%;
+    height: 190px;
+    background-color:pink;
+    
+
+}
+
+
+
+#ciano{
+     height: 250px;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    background-color:aqua;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.branca{
+    position: relative;
+    width: 20%;
+    height: 210px;
+    background-color: white;
+    border-radius: 5px;
+    text-align: center;
+}
+
+
+#laranja{
+     height: 250px;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    background-color: orange;
+    border:   8px solid palevioletred;
+    border-right: none;
+    border-left: none;
+}
+
+#amarelo{
+     height: 250px;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    background-color: yellow;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+}
+
+.azulescuro {
+    position: relative;
+    width: 47%;
+    height: 210px;
+    background-color: blue;
+   
+}
+
+.verde{
+    position: relative;
+    width: 47%;
+    height: 210px;
+    background-color: green; 
+   
+}
+
+
+
+#preto{
+     height: 100px;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    background-color: black;
+     border:   8px solid palevioletred;
+}

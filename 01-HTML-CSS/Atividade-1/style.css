@@ -1,0 +1,80 @@
+#fundo{
+    position: relative;
+    width: 90%;
+    height: 720px;
+    background-color: rgb(88, 107, 248);
+    margin: auto;
+}
+
+#topo{
+    position: relative;
+    width: 100%;
+    height: 100px;
+    background-color: #3fa7a5;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    
+}
+
+#le{
+    position: relative;
+    text-align: left;
+    width: 10%;
+    height: 580px;
+    background-color: hsl(207, 34%, 59%);
+    float: left;
+}
+
+#conteudo{
+    position: relative;
+    width: 75%;
+    height: 580px;
+    background-color: gray;
+    float: left;
+}
+
+#le2{
+    position: relative;
+    width: 15%;
+    height: 580px;
+    background-color:  hsl(207, 34%, 59%);
+    float: left;
+}
+
+#quadrado1{
+    position: relative;
+    width: 196px;
+    height: 180px;
+    background-color: white;
+    left: 4px;
+}
+
+#quadrado2{
+    position: relative;
+    width: 196px;
+    height: 180px;
+    background-color: white;
+    left: 4px;
+    top: 8px;
+}
+
+#rodape{
+    position: relative;
+    width: 100%;
+    height: 40px;
+    background-color: rgb(0, 123, 255);
+    clear: left;
+}
+
+#absoluta1{
+    position: absolute;
+    z-index: 1;
+    top: 500px;
+    left: 1050px;
+}
+
+img{
+    width: 150px;
+    height: 150px;
+}

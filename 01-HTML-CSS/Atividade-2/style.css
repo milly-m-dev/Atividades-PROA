@@ -1,0 +1,144 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    text-align: center;
+}
+
+
+/* HEADER */
+
+#header-principal {
+    width: 100%;
+    height: 100px;
+    background-color: black;
+    color: white;
+    font-size: 35px;
+    padding-top: 25px;
+}
+
+
+/* NAV PRINCIPAL */
+
+#nav-principal {
+    width: 100%;
+    height: 45px;
+    background-color: blue;
+    color: white;
+    text-align: left;
+    font-size: 30px;
+}
+
+
+/* ÁREA PRINCIPAL */
+
+#conteudo-principal {
+    position: relative;
+    width: 100%;
+    height: 600px;
+}
+
+
+/* NAV LATERAL */
+
+#nav-lateral {
+    width: 20%;
+    height: 100%;
+    background-color: green;
+    color: white;
+    float: left;
+    font-size: 30px;
+    padding-top: 20px;
+}
+
+
+/* SECTION */
+
+#section {
+    width: 60%;
+    height: 100%;
+    background-color: pink;
+    float: left;
+    padding: 20px;
+}
+
+
+/* HEADER DA SECTION */
+
+#header-section {
+    width: 100%;
+    height: 50px;
+    background-color: white;
+    padding-top: 10px;
+}
+
+
+/* DIV PRINCIPAL */
+
+#div-principal {
+    width: 100%;
+    height: 200px;
+    background-color: brown;
+    color: white;
+    font-size: 30px;
+    padding-top: 10px;
+    margin-top: 15px;
+}
+
+
+/* PARÁGRAFO */
+
+p {
+    width: 100%;
+    height: 100px;
+    background-color: #ccccff;
+    text-align: left;
+    margin: 15px 0;
+}
+
+
+/* DIVS MENORES */
+
+.div-menor {
+    width: 31%;
+    height: 130px;
+    background-color: #666;
+    color: white;
+    font-size: 30px;
+    float: left;
+    margin-right: 3.5%;
+}
+
+
+/* Tira a margem do último DIV */
+
+.div-menor:last-child {
+    margin-right: 0;
+}
+
+
+/* ASIDE */
+
+aside {
+    width: 20%;
+    height: 100%;
+    background-color: magenta;
+    color: white;
+    float: left;
+    font-size: 30px;
+}
+
+
+/* FOOTER */
+
+footer {
+    width: 100%;
+    height: 70px;
+    background-color: black;
+    color: white;
+    clear: left;
+    font-size: 30px;
+    padding-top: 15px;
+}
