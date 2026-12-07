@@ -7,11 +7,11 @@ Repositório para organizar e registrar exercícios, atividades, conteúdos e pr
 | Área | Conteúdo | Situação atual |
 |---|---|---|
 | [HTML & CSS](./01-HTML-CSS/) | Estruturação e estilização de páginas web | ✅ Exercícios realizados e já publicados em outro repositório |
-| [Lógica de Programação](./02-Logica-de-Programacao/) | Algoritmos e exercícios em Portugol | ⏳ Falta organizar e entregar |
+| [Lógica de Programação](./02-Logica-de-Programacao/) | Algoritmos e exercícios em Portugol | ✅ Exercícios realizados e já publicados |
 | [JavaScript](./03-JavaScript/) | Linguagem, DOM e interatividade | ✅ Exercícios realizados e já publicados em outro repositório |
 | [React](./04-React/) | Componentes e interfaces | ⏳ Atividade pendente de entrega |
 | [Banco de Dados](./05-Banco-de-Dados/) | Modelagem, diagramas e SQL | ⏳ Atividade pendente de entrega |
-| [Java](./06-Java/) | Fundamentos e programação orientada a objetos | 🟡 Exercícios realizados; falta organizar/publicar para entrega |
+| [Java](./06-Java/) | Fundamentos e programação orientada a objetos | ✅ Exercícios realizados, conteúdos anotados e já publicados |
 | [Atividades Extras](./07-Atividades-Extras/) | Exercícios adicionais e desafios | 🔎 A verificar se existem extras |
 | [Projetos Integradores](./08-Projetos-Integradores/) | Projetos que reúnem conhecimentos de diferentes áreas | 🔎 A organizar conforme necessário |
 
@@ -19,12 +19,12 @@ Repositório para organizar e registrar exercícios, atividades, conteúdos e pr
 
 ### Já realizados
 - HTML & CSS — exercícios concluídos; estão em repositório separado no GitHub.
+- Lógica de Programação — exercícios em Portugol.
 - JavaScript — exercícios concluídos; estão em repositório separado no GitHub.
-- Java — exercícios realizados; ainda precisam ser organizados/publicados neste repositório para entrega.
+- React — atividade.
+- Java — exercícios realizados e anotações em aula; publicados.
 
 ### Pendentes de organizar e entregar
-- Lógica de Programação — exercícios em Portugol.
-- React — atividade.
 - Banco de Dados — atividade.
 
 ## 🎯 Objetivo
