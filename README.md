@@ -10,10 +10,10 @@ Repositório para organizar e registrar exercícios, atividades, conteúdos e pr
 | [Lógica de Programação](./02-Logica-de-Programacao/) | Algoritmos e exercícios em Portugol | ✅ Exercícios realizados e já publicados |
 | [JavaScript](./03-JavaScript/) | Linguagem, DOM e interatividade | ✅ Exercícios realizados e já publicados em outro repositório |
 | [React](./04-React/) | Componentes e interfaces | ⏳ Atividade pendente de entrega |
-| [Banco de Dados](./05-Banco-de-Dados/) | Modelagem, diagramas e SQL | ⏳ Atividade pendente de entrega |
+| [Banco de Dados](./05-Banco-de-Dados/) | Modelagem, diagramas e SQL | ✅ Atividade realizada pendente a ser publicada |
 | [Java](./06-Java/) | Fundamentos e programação orientada a objetos | ✅ Exercícios realizados, conteúdos anotados e já publicados |
 | [Atividades Extras](./07-Atividades-Extras/) | Exercícios adicionais e desafios | 🔎 A verificar se existem extras |
-| [Projetos Integradores](./08-Projetos-Integradores/) | Projetos que reúnem conhecimentos de diferentes áreas | 🔎 A organizar conforme necessário |
+| [Projetos Integradores](./08-Projetos-Integradores/) | Projetos que reúnem conhecimentos de diferentes áreas | ✅ Projetos realizados e disponíveis nos repositórios UC1, UC2 e Xepa+|
 
 ## 📌 Status atual das entregas
 
